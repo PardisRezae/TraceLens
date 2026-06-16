@@ -1,0 +1,16 @@
+id: AUTH-001
+name: Multiple failed SSH logins
+description: Detects repeated failed login attempts from the same source IP.
+severity: high
+source: auth
+match:
+  event_type: login_failed
+threshold:
+  group_by: src_ip
+  count: 3
+  window_minutes: 10
+mitre_attack:
+  tactic: Credential Access
+  technique_id: T1110
+  technique: Brute Force
+

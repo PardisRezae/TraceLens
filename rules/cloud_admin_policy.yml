@@ -1,0 +1,14 @@
+id: AWS-001
+name: Administrator policy attached to user
+description: Detects attachment of the AWS AdministratorAccess policy to an IAM user.
+severity: high
+source: cloudtrail
+match:
+  event_type: AttachUserPolicy
+contains:
+  policy_arn: AdministratorAccess
+mitre_attack:
+  tactic: Privilege Escalation
+  technique_id: T1098
+  technique: Account Manipulation
+

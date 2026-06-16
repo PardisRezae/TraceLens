@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TraceLens</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Mini-SIEM Dashboard</p>
+        <h1>TraceLens</h1>
+      </div>
+      <div class="status-pill" id="healthStatus">Checking API</div>
+    </header>
+
+    <main class="layout">
+      <section class="metric-grid" aria-label="Security metrics">
+        <article class="metric">
+          <span class="metric-label">Events</span>
+          <strong id="eventCount">0</strong>
+        </article>
+        <article class="metric">
+          <span class="metric-label">Alerts</span>
+          <strong id="alertCount">0</strong>
+        </article>
+        <article class="metric">
+          <span class="metric-label">High Severity</span>
+          <strong id="highCount">0</strong>
+        </article>
+        <article class="metric">
+          <span class="metric-label">Rules</span>
+          <strong id="ruleCount">0</strong>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <div class="panel alert-panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">Detections</p>
+              <h2>Alert Queue</h2>
+            </div>
+            <button id="downloadReport" type="button" title="Open Markdown incident report">Report</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Severity</th>
+                  <th>Rule</th>
+                  <th>Source</th>
+                  <th>MITRE</th>
+                  <th>Evidence</th>
+                </tr>
+              </thead>
+              <tbody id="alertsTable"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="panel side-panel">
+          <div>
+            <p class="eyebrow">Sources</p>
+            <h2>Top IPs</h2>
+            <ul class="rank-list" id="topIps"></ul>
+          </div>
+
+          <div>
+            <p class="eyebrow">Coverage</p>
+            <h2>Rules Loaded</h2>
+            <ul class="rule-list" id="rulesList"></ul>
+          </div>
+        </aside>
+      </section>
+
+      <section class="panel event-panel">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Timeline</p>
+            <h2>Recent Events</h2>
+          </div>
+        </div>
+        <div id="eventTimeline" class="timeline"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+2026-05-23T21:10:01Z event=http_request src_ip=198.51.100.23 method=GET path=/ status=200 user_agent=Mozilla
+2026-05-23T21:12:35Z event=http_request src_ip=198.51.100.23 method=GET path=/login status=200 user_agent=Mozilla
+2026-05-23T21:13:07Z event=http_request src_ip=198.51.100.99 method=GET path="/products?id=1' OR '1'='1" status=200 user_agent=sqlmap
+2026-05-23T21:14:22Z event=http_request src_ip=198.51.100.23 method=POST path=/login status=302 user_agent=Mozilla
+

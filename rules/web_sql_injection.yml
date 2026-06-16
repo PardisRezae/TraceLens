@@ -1,0 +1,14 @@
+id: WEB-001
+name: SQL injection probe in URL
+description: Detects common SQL injection strings in web request paths.
+severity: medium
+source: web
+match:
+  event_type: http_request
+contains:
+  path: "' OR '1'='1"
+mitre_attack:
+  tactic: Initial Access
+  technique_id: T1190
+  technique: Exploit Public-Facing Application
+

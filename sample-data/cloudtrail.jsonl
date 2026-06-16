@@ -1,0 +1,4 @@
+{"eventTime":"2026-05-23T21:20:11Z","eventName":"ConsoleLogin","awsRegion":"us-east-1","sourceIPAddress":"198.51.100.8","userAgent":"Chrome","userIdentity":{"type":"IAMUser","userName":"devon"},"requestParameters":{}}
+{"eventTime":"2026-05-23T21:24:47Z","eventName":"AttachUserPolicy","awsRegion":"us-east-1","sourceIPAddress":"203.0.113.77","userAgent":"aws-cli/2.15","userIdentity":{"type":"IAMUser","userName":"intern-admin"},"requestParameters":{"userName":"intern-admin","policyArn":"arn:aws:iam::aws:policy/AdministratorAccess"}}
+{"eventTime":"2026-05-23T21:27:03Z","eventName":"ListBuckets","awsRegion":"us-east-1","sourceIPAddress":"198.51.100.8","userAgent":"aws-cli/2.15","userIdentity":{"type":"IAMUser","userName":"devon"},"requestParameters":{}}
+
